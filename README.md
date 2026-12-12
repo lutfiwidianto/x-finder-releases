@@ -58,13 +58,6 @@
 - **Live Status Checker**: Memfilter subdomain mana yang aktif menghasilkan respon HTTP/HTTPS valid.
 - **Reverse IP Lookup**: Menemukan domain-domain lain yang berada dalam satu alamat IP server target.
 
-### 3. 🛡️ Keamanan Tingkat Tinggi (Hardware TEE DRM Silicon)
-- **Bukan Berbasis IMEI / Android ID Biasa**: Device ID dihasilkan langsung dari enkripsi hardware silicon **MediaDrm Widevine TrustZone**.
-- **Anti-Spoofing & Anti-Clone**: Tahan terhadap manipulasi Custom ROM, Magisk Device Spoofer, ataupun aplikasi *clone*.
-- **Offline-Safe Smart Lease**: Berkat sistem *Smart Leased Cache*, aplikasi tetap berjalan super cepat (0 ms) tanpa membebani kuota internet setiap kali membuka fitur.
-
----
-
 ## 🚀 Panduan Penggunaan & Aktivasi Lisensi
 
 Aktivasi lisensi X-Finder dibuat sangat mudah dan **100% aman** tanpa perlu mengetik manual username atau kode acak:
