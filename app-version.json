@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.5.6",
-  "version_code": 21,
-  "download_url": "https://github.com/lutfiwidianto/x-finder-releases/releases/download/v2.5.6/xfinder-v2.5.6.apk",
-  "release_notes": "X-Finder Pro v2.5.6 Update:\n- Bilah Notifikasi Sistem Android: Notifikasi otomatis muncul di bilah atas HP saat lisensi disetujui Admin.\n- Sinkronisasi Status Lisensi Otomatis: Akses seluruh fitur Pro terbuka instan saat aktivasi disetujui.\n- Panel Kontrol WebApp Admin v3.3: Tab navigasi proporsional presisi dan persetujuan serentak durasi bebas.",
+  "latest_version": "2.5.7",
+  "version_code": 22,
+  "download_url": "https://github.com/lutfiwidianto/x-finder-releases/releases/download/v2.5.7/xfinder-v2.5.7.apk",
+  "release_notes": "X-Finder Pro v2.5.7 Update:\n- Pembayaran Otomatis QRIS langsung dari aplikasi dengan konfirmasi instan.\n- Paket harga lebih terjangkau mulai 7 Hari (Rp 2.000) dan 1 Bulan + App Sniffer (Rp 5.000).\n- Dukungan Kode Voucher Promo untuk potongan harga dan klaim bonus masa aktif.\n- Peningkatan keamanan dan stabilitas aplikasi tanpa hapus data saat update.",
   "mandatory": false
 }
